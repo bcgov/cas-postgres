@@ -5,11 +5,13 @@ on:
 
 permissions:
   contents: read
-  packages: write
+  
 
 jobs:
   docker-build:
     runs-on: ubuntu-latest
+    permissions:
+      packages: write
     steps:
       - uses: actions/checkout@v7
       - name: Set up Docker Buildx
