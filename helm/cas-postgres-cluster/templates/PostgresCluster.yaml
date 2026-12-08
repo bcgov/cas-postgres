@@ -69,8 +69,8 @@ spec:
 {{- end }}
 {{- end }}
       global:
-        repo1-retention-full: "90"
-        repo1-retention-full-type: time
+        repo1-retention-full: {{ .Values.postgresCluster.pgbackrest.retentionFullValue }}
+        repo1-retention-full-type: {{ .Values.postgresCluster.pgbackrest.retentionFullType }}
 {{- if index .Values "gcsBackups" "enable" }}
       configuration:
         - configMap:
