@@ -7,7 +7,7 @@ description: |-
 
 type: application
 
-version: 1.4.0
+version: 1.4.1
 
 # Postgres Operator version for which this chart has been built.
 # It will very likely work for later versions, in which case the list of compatible images will change.
@@ -18,4 +18,4 @@ dependencies:
   - name: terraform-bucket-provision
     version: "0.1.4"
     repository: https://bcgov.github.io/cas-pipeline/
-    condition: gcsBackups.enable
+    condition: terraform-bucket-provision.enabled
