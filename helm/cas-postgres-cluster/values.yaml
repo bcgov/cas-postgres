@@ -51,6 +51,7 @@ gcsBackups:
   bucketName: ~
 
 terraform-bucket-provision:
+  enabled: false
   terraform:
     # example syntax: '["bucketName"]'
     namespace_apps: ~
